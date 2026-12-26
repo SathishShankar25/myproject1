@@ -1,9 +1,5 @@
 streamlit
-opencv-python-headless
 numpy
 pandas
 matplotlib
 seaborn
-Pillow
-tqdm
-scikit-learn
