@@ -7,7 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1M08wbBYgV9lDsGasrM6_-9b_IDltSM92
 """
 
-!pip install numpy pandas matplotlib seaborn
 !pip install opencv-python pillow scikit-learn
 !pip install tensorflow streamlit plotly
 !pip install tqdm
