@@ -11,8 +11,7 @@ Original file is located at
 !pip install tensorflow streamlit plotly
 !pip install tqdm
 
-import os
-import cv2
+import streamlit as st
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
